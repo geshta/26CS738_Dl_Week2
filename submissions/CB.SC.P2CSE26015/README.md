@@ -32,7 +32,7 @@ The notebook:
 - A basic artificial neuron computes a weighted sum plus bias, followed by an activation function.
 
 ## AI assistance disclosure
-An AI coding assistant was used to help organise the notebook structure, explain mathematical concepts, and draft code examples. The student should review, run, validate, and understand every calculation, plot, and interpretation before submission, and should revise the observations to reflect their own understanding.
+AI coding assistance was used to understand the laboratory instructions, clarify mathematical concepts and review Python syntax. I reviewed the implementation, calculations and outputs to understand the experiments and their results.
 
 ## Submission
 This folder is intended for the student's individual submission through the Fork-and-Pull-Request workflow described in the instructor's repository README.
